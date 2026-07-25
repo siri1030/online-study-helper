@@ -1,0 +1,134 @@
+.page {
+  padding-bottom: 2rem;
+}
+
+.heading {
+  margin: 0 0 0.35rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.lead {
+  margin: 0 0 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.loading,
+.empty {
+  color: var(--text-muted);
+  margin: 1rem 0;
+}
+
+.error {
+  padding: 0.6rem 1rem;
+  background: rgba(239, 68, 68, 0.12);
+  color: var(--error);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.cardHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1rem;
+  background: none;
+  border: none;
+  color: var(--text);
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cardHeader:hover {
+  background: var(--surface-hover);
+}
+
+.cardTitle {
+  flex: 1;
+  font-weight: 600;
+}
+
+.cardDate {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.chevron {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.cardBody {
+  padding: 0 1rem 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.cardBody section {
+  margin-top: 1rem;
+}
+
+.cardBody h4 {
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.summaryText {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.keyPoints {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.actions {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.deleteBtn {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.875rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 8px;
+}
+
+.deleteBtn:hover:not(:disabled) {
+  color: var(--error);
+  border-color: var(--error);
+}
+
+.deleteBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
