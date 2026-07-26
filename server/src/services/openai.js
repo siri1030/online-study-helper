@@ -17,7 +17,7 @@ Return only valid JSON in this exact format:
 
 export async function generateSummaryWithOpenAI(text) {
   const apiKey = process.env.GEMINI_API_KEY;
-  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  const model = "gemini-2.5-flash";
 
   if (!apiKey) {
     throw new Error("Gemini API key is not configured.");
